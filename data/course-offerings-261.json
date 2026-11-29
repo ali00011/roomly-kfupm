@@ -3,9 +3,9 @@
   "source": "https://registrar.kfupm.edu.sa/course-offerings",
   "sourceTermCode": "202610",
   "mode": "synced",
-  "fetchedAt": "2026-11-27T16:03:40.481Z",
+  "fetchedAt": "2026-11-29T05:24:09.518Z",
   "departmentCount": 33,
-  "offeringCount": 2957,
+  "offeringCount": 2959,
   "note": "Synced from the official TERM 261 Course Offering page. Rooms observed in offering rows are included; add a verified room inventory separately to include rooms with no scheduled offering.",
   "rooms": [
     {
@@ -5933,6 +5933,21 @@
       "instructionalMethod": ""
     },
     {
+      "course": "BIOE699",
+      "section": "01",
+      "activity": "SEM",
+      "crn": "15636",
+      "courseName": "Seminar",
+      "instructor": "IBRAHEEM AL NAIB",
+      "departmentCode": "BIOE",
+      "department": "Bioengineering",
+      "days": "T",
+      "start": "13:00",
+      "end": "14:15",
+      "location": "4-125",
+      "instructionalMethod": ""
+    },
+    {
       "course": "LS 530",
       "section": "02",
       "activity": "LEC",
@@ -5945,6 +5960,21 @@
       "start": "14:00",
       "end": "15:15",
       "location": "59-2003",
+      "instructionalMethod": ""
+    },
+    {
+      "course": "LS 599",
+      "section": "01",
+      "activity": "SEM",
+      "crn": "11955",
+      "courseName": "Seminar",
+      "instructor": "IBRAHEEM AL NAIB",
+      "departmentCode": "BIOE",
+      "department": "Bioengineering",
+      "days": "T",
+      "start": "13:00",
+      "end": "14:15",
+      "location": "4-125",
       "instructionalMethod": ""
     },
     {
