@@ -3,7 +3,7 @@
   "source": "https://registrar.kfupm.edu.sa/course-offerings",
   "sourceTermCode": "202610",
   "mode": "synced",
-  "fetchedAt": "2026-12-10T02:18:46.606Z",
+  "fetchedAt": "2026-12-10T21:55:32.369Z",
   "departmentCount": 33,
   "offeringCount": 2959,
   "note": "Synced from the official TERM 261 Course Offering page. Rooms observed in offering rows are included; add a verified room inventory separately to include rooms with no scheduled offering.",
@@ -33575,7 +33575,7 @@
       "start": "20:10",
       "end": "21:25",
       "location": "22-120",
-      "instructionalMethod": "Active Learning"
+      "instructionalMethod": "HIVE Section"
     },
     {
       "course": "MATH533",
